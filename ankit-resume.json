@@ -1,0 +1,151 @@
+{
+  "personalInfo": {
+    "name": "Ankit Jha",
+    "subheading": "Hyderabad, India",
+    "email": "ajha211@gmail.com",
+    "phone": "+91-7584000408",
+    "links": "<a href=\"https://github.com/dhaniyapatta\">GitHub</a>  |  <a href=\"https://www.linkedin.com/in/ankit-jha-25a839193/\">LinkedIn</a>  |  <a href=\"https://dhaniyapatta.github.io/portfolio/\">Portfolio</a>"
+  },
+  "sections": [
+    {
+      "id": "sec-edu",
+      "type": "education",
+      "title": "EDUCATION",
+      "entries": [
+        {
+          "id": "e1",
+          "year": "2019 – 2023",
+          "degree": "Bachelor of Technology in Computer Science Engineering (Minor in Big Data Analytics)",
+          "institute": "Manipal Institute of Technology, Manipal, India",
+          "score": "8.61/10"
+        }
+      ]
+    },
+    {
+      "id": "sec-exp",
+      "type": "work_experience",
+      "title": "EXPERIENCE",
+      "entries": [
+        {
+          "id": "w1",
+          "group": "Full Time",
+          "role": "Software Engineer",
+          "company": "Wells Fargo",
+          "location": "Hyderabad",
+          "period": "Aug 2024 – Present",
+          "bullets": [
+            "Integrated <b>SWIFT GPI Tracker API</b> into Pega workflows, reducing cross-border wire investigation time <b>60%</b> (45→18 min), auto-closing <b>34%</b> of cancellation cases, and lifting same-day resolution to <b>90%</b> across 1,200+ daily cases.",
+            "Architected <b>Pega API-first platform</b> replacing 15-year-old Citrix legacy system — achieving <b>90%+</b> test automation from zero and cutting case resolution <b>86%</b> (25→3.5 min) for wire investigations on a $2.5T/day corridor.",
+            "Delivered full <b>ISO 20022 migration</b> (SWIFT MX + Fedwire) across 140+ counterparty banks, replacing 50-year-old formats with structured XML, reducing sanctions screening false positives <b>30%</b> ahead of SWIFT's global deadline.",
+            "Built <b>real-time ACK/NACK engine</b> across 3 source systems tracking 5,000 daily outbound payments — eliminating 500 analyst-hours/week of manual status-checking and achieving <b>0→100%</b> automated acknowledgment coverage.",
+            "Designed <b>decision-table-driven auto-resolution engine</b> achieving <b>55% STP</b> across four wire investigation types (800 cases/day), cutting resolution from 30 min to &lt;5 min and reducing message errors from <b>8% to 0.4%</b>.",
+            "Built <b>automated value date compensation engine</b> with <b>90% STP</b> (from 0%), reducing claim resolution from 45 min to &lt;4 min across 200 daily claims and recovering an estimated <b>$3.2M annually</b> in delayed interest compensation."
+          ]
+        },
+        {
+          "id": "w2",
+          "group": "Full Time",
+          "role": "Program Associate",
+          "company": "Wells Fargo",
+          "location": "Hyderabad",
+          "period": "Sep 2023 – July 2024",
+          "bullets": [
+            "Led rebuild of 30-year-old government reclamation system into <b>Pega platform</b>, eliminating $500K+ in annual maintenance costs and reducing claim processing time by 45% across thousands of federal/state agency claims.",
+            "Built <b>multi-channel payment engine</b> in Pega (checks, ACH, wire, internal transfers) with automated routing — cutting estate payment processing time 60% and manual errors 50% for 55+ agents handling 2,000+ monthly cases.",
+            "Built a <b>RAG/LangChain-powered ESG Intelligence Hub</b> with AI chatbot delivering <b>70%</b> faster analysis and automated compliance mapping across 3 frameworks — selected for spike eval to save 500+ analyst hours and address $2B+ regulatory exposure.",
+            "Developed <b>OCR-based death certificate verification engine</b> handling 50+ state formats with <b>93% accuracy</b> — reducing document processing time 80% and eliminating 75% of manual data entry errors across 2,000+ monthly submissions."
+          ]
+        },
+        {
+          "id": "w3",
+          "group": "Intern",
+          "role": "Intern Analyst",
+          "company": "Wells Fargo",
+          "location": "",
+          "period": "Jan 2023 – Jul 2023",
+          "bullets": [
+            "Authored <b>top-3 firm-wide whitepaper</b> (top 2.5% of 120+ submissions) on privacy-preserving voice payments for seniors, prototyping on-device biometric MFA that lifted task completion from <b>54%→91%</b> while cutting payment time 40%."
+          ]
+        },
+        {
+          "id": "w4",
+          "group": "Intern",
+          "role": "Research Intern – Cognitive Science",
+          "company": "IIIT Hyderabad",
+          "location": "Hyderabad",
+          "period": "May 2022 – Dec 2022",
+          "bullets": [
+            "Conducted advanced analysis of <b>EEG datasets</b> to investigate human memory and visual perception under the guidance of <b>Dr. Vishnu Sreekumar at MANDA Lab</b>, utilizing Python, MATLAB, TensorFlow, EEGLAB, and MNE."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-projects",
+      "type": "custom",
+      "title": "KEY PROJECTS & PUBLICATIONS",
+      "entries": [
+        {
+          "id": "pr1",
+          "label": "",
+          "description": "<b>PDSafe:</b> Built a mobile app enabling <b>early Parkinson's screening</b> via smartphone handwriting tests, democratizing neurological diagnosis for underserved communities without access to specialist care."
+        },
+        {
+          "id": "pr2",
+          "label": "",
+          "description": "<b>Hernia Detection (FruitPunch AI):</b> Developed deep learning models on X-ray images to assist clinicians in faster, more accurate hernia diagnosis — reducing diagnostic burden in high-volume radiology settings."
+        },
+        {
+          "id": "pr3",
+          "label": "",
+          "description": "<b>Published 2 peer-reviewed papers:</b> GesSure (AIAD 2022) on accessible gesture-based interfaces and Real-time Lane Recognition (RCAAI 2022) for autonomous vehicle safety."
+        }
+      ]
+    },
+    {
+      "id": "sec-pos",
+      "type": "positions",
+      "title": "POSITIONS OF RESPONSIBILITY",
+      "entries": [
+        {
+          "id": "po1",
+          "role": "AI Head",
+          "org": "RUGVED Systems",
+          "year": "Jun 2020 – Jul 2022",
+          "bullets": [
+            "Built and led a <b>20-member</b> AI team, secured <b>Rs. 20 lakhs</b> in funding, mentored students to <b>6 publications</b> and <b>2 international wins</b> in autonomous vehicles, HCI, and Medical AI research."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-venture",
+      "type": "positions",
+      "title": "ENTREPRENEURIAL / NON-PROFIT VENTURE",
+      "entries": [
+        {
+          "id": "v1",
+          "role": "Founder",
+          "org": "Pretty Little Fits",
+          "year": "2020 – 2022",
+          "bullets": [
+            "Founded ecommerce apparel business grossing <b>₹20L+ turnover</b>, fulfilling <b>4000+ orders</b>, curating <b>1000+ SKUs</b> across <b>30+ global brands</b>; trained and led <b>2 interns</b>.",
+            "Built a <b>12K+ follower</b> community; featured in <b>Deccan Herald &amp; LBB Top 10</b> thrift stores; earned <b>5-star</b> Google rating serving <b>600+ customers</b>."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-awards",
+      "type": "custom",
+      "title": "AWARDS",
+      "entries": [
+        {
+          "id": "aw1",
+          "label": "",
+          "description": "<b>Winner</b>, Def Hacks Global 2.0 (MLH, 2020)  |  <b>Special Mention</b>, Manipal Hackathon 2020  |  <b>2nd Runner Up</b>, Smart India Hackathon  |  <b>Runners Up</b>, ROSCore, TechTatva MIT 2022"
+        }
+      ]
+    }
+  ]
+}
